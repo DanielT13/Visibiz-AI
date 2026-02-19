@@ -1,0 +1,67 @@
+🎯 Vision : Visibiz AI = Le HubSpot africain, simple et mobile
+Réalités togolaises à intégrer
+Contrainte	Solution
+📱 Mobile-first (80%+ sur téléphone)	Interface 100% responsive, actions en 1-2 taps
+🌐 Connexion lente (3G dominant)	Pages légères, lazy loading, mode offline
+💰 Paiement local	TMoney, Flooz (déjà prévu), pas de carte bancaire
+🗣️ Multilinguisme	Français + Éwé + Kabyè
+📸 Commerce visuel	Instagram/TikTok = catalogues photo/vidéo
+💬 WhatsApp = canal #1	Tout passe par WhatsApp au Togo
+🏗️ Fonctionnalités proposées (par priorité)
+Phase 1 — Marketing WhatsApp avancé ⭐
+C'est le canal roi au Togo. Il faut le rendre surpuissant :
+
+Diffusion en masse — Envoyer un message promo à tous les contacts d'un segment (ex: "tous les grossistes de Lomé")
+Templates marketing — Bibliothèque de messages pré-écrits (promos, relances, lancement produit) validés par Meta
+Catalogue WhatsApp — Synchroniser les produits avec le catalogue WhatsApp Business
+Réponses rapides IA — L'IA suggère des réponses basées sur le contexte de la conversation
+Programmation — Planifier l'envoi de messages à la meilleure heure (IA détermine quand les clients répondent le plus)
+Phase 2 — Instagram & Facebook intégrés
+Publication cross-plateforme — Créer un post et le publier sur WhatsApp Status + Instagram + Facebook en un clic
+Inbox unifié — Tous les messages (WhatsApp + Instagram DM + Messenger) dans une seule interface
+Commentaires → Contacts — Quand quelqu'un commente "prix?" sur Instagram, l'IA l'ajoute automatiquement comme lead et envoie un DM
+Stories → Catalogue — Transformer les photos produits en stories Instagram + statuts WhatsApp
+Phase 3 — Automatisations marketing
+Workflows automatiques :
+Client achète → Message de remerciement automatique (J+0)
+Pas de réponse → Relance automatique (J+3)
+Anniversaire client → Message personnalisé
+Nouveau produit → Notification aux clients intéressés par la catégorie
+Séquences de nurturing — Série de messages progressifs pour convertir un prospect
+Phase 4 — Analytics & IA
+Tableau de bord marketing — ROI par campagne, taux d'ouverture, taux de conversion
+Lead scoring IA — Score automatique de chaque contact (chaud/tiède/froid)
+Prédiction de vente — "Ce client va probablement acheter dans les 7 prochains jours"
+Générateur de contenu IA — Décrire un produit → l'IA crée le texte marketing en français/éwé
+📱 UX simplifiée pour le contexte africain
+Principes de design
+Maximum 3 taps pour toute action (envoyer un message, créer une campagne, voir un rapport)
+Interface vocale — Dicter un message au lieu de taper (crucial pour les commerçants occupés)
+Mode données réduites — Compresser les images, lazy load, cache agressif
+Onboarding guidé — Tutoriel étape par étape avec vidéos en français
+WhatsApp comme point d'entrée — Les commerçants peuvent interagir avec Visibiz via WhatsApp lui-même (envoyer "STATS" pour recevoir un résumé)
+Navigation proposée
+📊 Dashboard     → Vue d'ensemble en un coup d'œil
+💬 Messages      → Inbox unifié (WhatsApp + IG + FB)
+📢 Campagnes     → Créer, envoyer, suivre
+👥 Contacts      → CRM avec segments et scores
+📸 Contenu       → Bibliothèque photos/vidéos produits
+📈 Analytics     → Performances marketing
+⚙️ Paramètres   → Comptes, paiement, langue
+🔧 Stack technique à ajouter
+Besoin	Solution
+IA (réponses, scoring, contenu)	API Gemini (gratuit jusqu'à un seuil) ou OpenAI
+Instagram API	Instagram Graph API (via Meta Business Suite)
+Facebook API	Facebook Graph API (pages, messenger)
+Programmation messages	Vercel Cron Jobs ou Supabase Edge Functions
+File d'attente	Supabase Realtime + table scheduled_messages
+Stockage médias	Supabase Storage (images/vidéos produits)
+Notifications push	Service Worker (PWA)
+🗺️ Roadmap suggérée
+Mois	Livrable
+Mois 1	WhatsApp marketing avancé (diffusion, templates, programmation)
+Mois 2	Réponses IA + Lead scoring + Générateur de contenu
+Mois 3	Instagram + Facebook intégrés (inbox unifié)
+Mois 4	Workflows automatiques + Séquences de nurturing
+Mois 5	Analytics avancées + Prédictions IA
+Mois 6	Mode PWA offline + Interface vocale + Multilinguisme
